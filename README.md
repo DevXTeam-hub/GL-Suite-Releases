@@ -2,12 +2,10 @@
 
 A Windows companion for **GameLoop** and **PUBG Mobile**: launch PUBG at the right resolution, tune graphics and FPS presets, align keymaps, boost GameLoop's session, and back up or import PUBG's resources.
 
-[![Download](https://img.shields.io/github/v/release/DevXTeam-hub/GL-Suite-Releases?label=Download&style=for-the-badge)](https://github.com/DevXTeam-hub/GL-Suite-Releases/releases/latest)
+[![Download](https://img.shields.io/github/v/release/DevXTeam-hub/GL-Suite-Releases?label=Download&style=for-the-badge)](https://devxteam-hub.github.io/GL-Suite-Releases/)
 
 **Download page (always the newest version):**
-https://github.com/DevXTeam-hub/GL-Suite-Releases/releases/latest
-
-Under **Assets**, click `GL-Performance-Suite-<version>.exe` (for example `GL-Performance-Suite-1.1.1.exe`).
+https://devxteam-hub.github.io/GL-Suite-Releases/
 
 All versions and what changed: [Releases](https://github.com/DevXTeam-hub/GL-Suite-Releases/releases)
 
