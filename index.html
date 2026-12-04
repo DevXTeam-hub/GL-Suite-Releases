@@ -42,6 +42,8 @@
   }
   .download:hover, .download:focus-visible { box-shadow: 0 0 24px rgba(98,253,208,.35), 0 10px 30px rgba(0,0,0,.35); transform: translateY(-1px); outline: none; }
   .download svg { width: 22px; height: 22px; flex: none; }
+  .actions { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 18px 34px; }
+  .download.alt { background: rgba(11,31,36,.72); }
   .meta { margin-top: 14px; color: var(--muted); font-size: 14px; min-height: 22px; }
   .meta b { color: var(--text); font-weight: 600; }
   main .wrap { padding: 46px 0 30px; }
@@ -70,11 +72,22 @@
     <div class="brand"><img src="assets/logo.png" alt=""><span>GL Performance Suite</span></div>
     <h1>Get the most out of GameLoop and PUBG Mobile</h1>
     <p class="lead">Launch PUBG at the resolution you choose, set lobby and match FPS presets, align keymaps, boost GameLoop's session and import PUBG's resources in minutes.</p>
-    <a class="download" id="download" href="https://github.com/DevXTeam-hub/GL-Suite-Releases/releases/latest">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
-      <span id="download-label">Download for Windows</span>
-    </a>
-    <div class="meta" id="meta">Windows 10 and 11 · 64-bit</div>
+    <div class="actions">
+      <div>
+        <a class="download" id="download" href="https://github.com/DevXTeam-hub/GL-Suite-Releases/releases/latest">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+          <span id="download-label">Download for Windows</span>
+        </a>
+        <div class="meta" id="meta">Windows 10 and 11 · 64-bit</div>
+      </div>
+      <div>
+        <a class="download alt" href="https://github.com/DevXTeam-hub/GL-Suite-Releases/releases/download/gameloop-2.0.0.6/GameLoop-Setup-2.0.0.6.exe">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+          <span>Download GameLoop</span>
+        </a>
+        <div class="meta"><b>7.7 MB</b> · v2.0.0.6 · official installer, signed by Tencent</div>
+      </div>
+    </div>
   </div>
 </header>
 
@@ -106,12 +119,6 @@
           <li>GameLoop (in-game preset sync and some PUBG tools need GameLoop 7.0.176.0 and PUBG Mobile Global 4.7.0)</li>
           <li>Nothing else: the .NET runtime is included</li>
         </ul>
-      </section>
-      <section class="card">
-        <h2>GameLoop</h2>
-        <p>Need GameLoop? Download the official installer, signed by Tencent and unchanged.</p>
-        <p><a href="https://github.com/DevXTeam-hub/GL-Suite-Releases/releases/download/gameloop-2.0.0.6/GameLoop-Setup-2.0.0.6.exe">Download GameLoop 2.0.0.6</a> <span class="note">· 7.7 MB</span></p>
-        <p class="note">It downloads the rest of GameLoop while it installs, so keep the PC online.</p>
       </section>
     </div>
 
