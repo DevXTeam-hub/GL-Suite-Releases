@@ -60,6 +60,13 @@
   .social .discord:hover, .social .discord:focus-visible { box-shadow: 0 0 22px rgba(136,145,255,.4), 0 10px 30px rgba(0,0,0,.35); }
   .meta { margin-top: 14px; color: var(--muted); font-size: 14px; min-height: 22px; }
   .meta b { color: var(--text); font-weight: 600; }
+  .count {
+    display: inline-flex; align-items: center; gap: 7px; margin-top: 8px; padding: 4px 11px; border-radius: 999px;
+    background: rgba(98,253,208,.08); border: 1px solid rgba(98,253,208,.28); color: var(--mint);
+    font-size: 13px; font-weight: 600; letter-spacing: .01em;
+  }
+  .count[hidden] { display: none; }
+  .count svg { width: 14px; height: 14px; flex: none; }
   main .wrap { padding: 46px 0 30px; }
   .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; }
   .card { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 22px 24px; }
@@ -93,6 +100,7 @@
           <span id="download-label">Download for Windows</span>
         </a>
         <div class="meta" id="meta">Windows 10 and 11 · 64-bit</div>
+        <div class="count" id="suite-count" hidden></div>
       </div>
       <div>
         <a class="download alt" href="https://github.com/DevXTeam-hub/GL-Suite-Releases/releases/download/gameloop-2.0.0.6/GameLoop-Setup-2.0.0.6.exe">
@@ -100,6 +108,7 @@
           <span>Download GameLoop</span>
         </a>
         <div class="meta"><b>7.7 MB</b> · v2.0.0.6 · official installer, signed by Tencent</div>
+        <div class="count" id="gameloop-count" hidden></div>
       </div>
       <div>
         <div class="social">
@@ -202,6 +211,27 @@
         list.replaceChildren(...lines.map(text => { const item = document.createElement("li"); item.textContent = text; return item; }));
       }
     } catch { /* Keep the release page link. */ }
+  })();
+
+  // Download counters: the sum of GitHub's own download counts for every setup file, across all releases.
+  // If GitHub's API is unavailable (for example rate-limited), the counters stay hidden.
+  (async () => {
+    try {
+      const response = await fetch("https://api.github.com/repos/DevXTeam-hub/GL-Suite-Releases/releases?per_page=100",
+        { headers: { Accept: "application/vnd.github+json" } });
+      if (!response.ok) return;
+      const assets = (await response.json()).flatMap(release => release.assets || []);
+      const total = pattern => assets.filter(asset => pattern.test(asset.name)).reduce((sum, asset) => sum + asset.download_count, 0);
+      const show = (id, count) => {
+        if (!count) return;
+        const element = document.getElementById(id);
+        element.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>';
+        element.append(`${count.toLocaleString("en-US")} downloads`);
+        element.hidden = false;
+      };
+      show("suite-count", total(/^GL-Performance-Suite-\d+\.\d+\.\d+\.exe$/));
+      show("gameloop-count", total(/^GameLoop-Setup-[\d.]+\.exe$/));
+    } catch { /* Leave the counters hidden. */ }
   })();
 </script>
 </body>
