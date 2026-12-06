@@ -1,0 +1,55 @@
+# Keeps stats.json (newest version and download counts) current for the download page, so visitors' browsers
+# never call GitHub's API themselves (it allows only 60 calls per hour per internet connection).
+name: Download page stats
+
+on:
+  release:
+    types: [published, edited, deleted]
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: download-page-stats
+  cancel-in-progress: false
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build stats.json
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/${{ github.repository }}/releases?per_page=100" > "$RUNNER_TEMP/releases.json"
+          gh api "repos/${{ github.repository }}/releases/latest" > "$RUNNER_TEMP/latest.json"
+          jq -n --slurpfile all "$RUNNER_TEMP/releases.json" --slurpfile latest "$RUNNER_TEMP/latest.json" '
+            def suite: test("^GL-Performance-Suite-[0-9]+\\.[0-9]+\\.[0-9]+\\.exe$");
+            ($latest[0]) as $release
+            | ([$release.assets[] | select(.name | suite)] | first) as $asset
+            | [$all[0][].assets[]] as $assets
+            | {
+                version: ($asset.name | capture("(?<v>[0-9]+\\.[0-9]+\\.[0-9]+)").v),
+                file: $asset.name,
+                url: $asset.browser_download_url,
+                size: $asset.size,
+                published: $release.published_at,
+                notes: ($release.body // ""),
+                suiteDownloads: ([$assets[] | select(.name | suite) | .download_count] | add // 0),
+                gameloopDownloads: ([$assets[] | select(.name | test("^GameLoop-Setup-[0-9.]+\\.exe$")) | .download_count] | add // 0)
+              }' > stats.json
+          cat stats.json
+
+      - name: Commit if changed
+        run: |
+          git add stats.json
+          if git diff --cached --quiet; then echo "No change."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update download page stats"
+          git push
