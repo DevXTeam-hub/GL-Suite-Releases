@@ -5,6 +5,6 @@
   "size": 76217344,
   "published": "2026-12-08T09:34:52Z",
   "notes": "﻿GL Performance Suite 1.1.11\n\nDisplay\n- Fixed: Apply optimization and Launch PUBG Mobile stopped with \"PUBG uses a custom GameLoop resolution. Select a preset in GameLoop before syncing clarity.\" when GameLoop still had an old custom size saved (for example 2560 x 1920).\n- The resolution or iPad view you pick in GL Suite now always applies. A custom size you set yourself in GameLoop is kept as long as GL Suite asks for the same gear and aspect; otherwise it is replaced, and the old setting is saved in your GL Suite backups.\n\nUninstall\n- If GameLoop is installed, GL Suite's keymap layouts (\"GL FINAL ...\" and \"Custom Mapping\") are removed from it. Your own layouts stay; if a GL Suite layout was selected, your newest layout is selected instead.\n- PUBG's resolution in GameLoop is set back to 1920 x 1080 (1080p, 16:9). Your FPS setting stays.\n- Everything removed or changed is saved in your GL Suite backups first.\r\n",
-  "suiteDownloads": 826,
-  "gameloopDownloads": 250
+  "suiteDownloads": 849,
+  "gameloopDownloads": 251
 }
