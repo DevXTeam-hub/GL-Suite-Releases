@@ -4,7 +4,7 @@
   "url": "https://github.com/DevXTeam-hub/GL-Suite-Releases/releases/download/v1.1.13/GL-Performance-Suite-1.1.13.exe",
   "size": 76226560,
   "published": "2026-12-08T11:43:12Z",
-  "notes": "VM minimum is now 4 CPU cores and 4 GB RAM (2 cores / 2 GB move up to 4 automatically)\nPicking OpenGL now suggests Vulkan for smooth, stutter-free gameplay\nCleaner screens: rarely used cards and buttons removed",
+  "notes": "﻿## GL Performance Suite 1.1.13\n\n### Changes\n- GameLoop VM resources: the minimum is now **4 CPU cores** and **4 GB RAM**. The 2-core and 2 GB choices are gone; a saved 2 cores / 2 GB setting moves up to 4 automatically and is applied at the next Apply or Launch. Low RAM made PUBG drop grass and tree detail.\n- Recommended profiles give 4 cores on PCs with 6 or more threads and 4 GB on PCs with 7.5 GB or more usable memory.\n- Choosing **OpenGL** as the graphics engine now shows a warning that it can cause camera and mouse stutter, with a one-click switch to **Vulkan**.\n\n### Interface\n- Removed from view: the profile dropdown, Quick profiles, Recommended profile, Auto optimize and Best graphics buttons, NVIDIA Image Scaling card, Camera and aiming card, the PC Check GPU / Boost Lab buttons, and the PUBG resources Back up / Open backups folder buttons.\n- Restore profile defaults and Restart GameLoop stay in Quick Actions.\r\n",
   "suiteDownloads": 862,
   "gameloopDownloads": 253
 }
