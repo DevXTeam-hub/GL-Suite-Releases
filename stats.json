@@ -5,6 +5,6 @@
   "size": 76213248,
   "published": "2026-12-08T01:32:35Z",
   "notes": "GL Performance Suite 1.1.10\n\nPUBG graphics on a fresh install (new)\n- On a fresh PUBG install there is no settings file yet, so the chosen FPS and graphics presets could not be applied. Now, on the first launch only, PUBG starts normally, GL Suite closes GameLoop once it is up, writes your chosen presets while GameLoop is closed, and asks you to launch again.\n- Nothing is written while the game is running. Later launches work exactly as before.\n\nDisplay\n- TAC Panel's leftover display lock (it stays in GameLoop after TAC is removed) is removed at launch, so GL Suite's resolution applies. Its settings are saved in your GL Suite backups.\n- Fixed \"unrecognized PUBG display settings format\" on some PCs; a missing PUBG settings file on the first run no longer stops the launch.\n\nPUBG resource import\n- An import that stopped part way (for example when ADB dropped) now resumes and reuses the files already copied, instead of failing the free-space check.\n\nUninstall (new wizard)\n- Uninstall now opens a wizard like setup: Confirm → Uninstalling → Finish.\n- It puts back GameLoop's own renderer files and Windows startup, and removes GL Suite's firewall rules and sign-in startup.\n- Optional: also delete your GL Suite profiles, keymaps and backups.\n\nFixes\n- \"Block GameLoop auto-start\" now works after GameLoop was reinstalled in another folder.\n- Publisher shown as DevX in Windows Installed Apps.\n",
-  "suiteDownloads": 794,
-  "gameloopDownloads": 245
+  "suiteDownloads": 798,
+  "gameloopDownloads": 246
 }
