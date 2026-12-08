@@ -4,7 +4,7 @@
   "url": "https://github.com/DevXTeam-hub/GL-Suite-Releases/releases/download/v1.1.12/GL-Performance-Suite-1.1.12.exe",
   "size": 76226048,
   "published": "2026-12-08T10:53:31Z",
-  "notes": "Fixed: F/G/H pickup keys in iPad, 16:10 and 2300x1920 layouts (GL FINAL 23)\nRunning Setup on a PC with GL Suite now updates it; older versions are blocked\nUninstall: close GameLoop first; PUBG reset to Smooth, 90 FPS, content scale 1x\nInstaller messages now match the dark theme",
+  "notes": "GL Performance Suite 1.1.12\n\nKeymaps\n- Fixed: F, G and H picked the wrong item (or nothing) in the iPad, 16:10 and 2300x1920 layouts. On these screen shapes PUBG shows the Nearby pickup list from the top of the screen; the layouts now tap list items 1, 2 and 3 there. Checked against an in-match 3840 x 2880 screenshot.\n- These layouts are now named GL FINAL 23 and are added to GameLoop on your next launch. The 16:9 layouts (GL FINAL 22) are unchanged.\n\nSetup\n- Running Setup on a PC that already has GL Suite now opens an Update wizard (no license page). Your profiles, keymaps, layouts and settings are kept. Running the same version again offers Reinstall, which repairs the files.\n- An older Setup can no longer be installed over a newer GL Suite. Nothing is changed in that case.\n- Setup messages now match the dark wizard theme.\n\nUninstall\n- Uninstall now asks you to close GameLoop first, and changes nothing until you do.\n- If GameLoop is installed, PUBG's graphics are set to Smooth with 90 FPS (Extreme+) in the lobby and in matches, and the content scale goes back to 1x. This comes on top of 1.1.11's cleanup (GL Suite keymap layouts removed, resolution 1920 x 1080).",
   "suiteDownloads": 853,
   "gameloopDownloads": 252
 }
