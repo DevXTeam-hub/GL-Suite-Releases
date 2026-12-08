@@ -1,10 +1,10 @@
 {
-  "version": "1.1.9",
-  "file": "GL-Performance-Suite-1.1.9.exe",
-  "url": "https://github.com/DevXTeam-hub/GL-Suite-Releases/releases/download/v1.1.9/GL-Performance-Suite-1.1.9.exe",
-  "size": 76189184,
-  "published": "2026-12-07T18:44:18Z",
-  "notes": "GL Performance Suite 1.1.9\n\niPad view (new)\n- The GameLoop display resolution picker is replaced by an iPad view dropdown: Off (16:9), 1440 × 1080, 1920 × 1200, 1920 × 1440, 2300 × 1920, 2560 × 1920, 2880 × 2160, 3840 × 2880 and Custom size.\n- 1920 × 1440, 2560 × 1920, 3840 × 2880 (4:3) and 1920 × 1200 (16:10) are made exactly by GameLoop. The render resolution then sets only the content scale.\n- 1440 × 1080, 2300 × 1920, 2880 × 2160 and Custom size use GameLoop's custom size, which GameLoop shrinks to fit your screen (the shape stays the same).\n- Off switches GameLoop back to 16:9.\n\niPad keymaps (new)\n- New built-in layouts for iPad 4:3, 16:10 and 2300 × 1920, each for 4K, 2K and 1080p render resolution.\n- The keymap follows your render resolution: for example, with a 4K render every 4:3 size uses GL FINAL 22 iPad 4K.\n- Custom size uses a new \"Custom Mapping\" layout (a copy of the iPad 4K layout). Adjust it in GameLoop to fit your size; GL Suite never overwrites a layout GameLoop already has.\n\nKeymap\n- Mouse wheel weapon switch reversed: wheel forward now takes gun 2, wheel back takes gun 1, in all layouts.\n- All layouts are renamed GL FINAL 22, so every PC gets them once after the update.\n\nOverlay\n- The performance overlay now shows only while the game is in focus and hides when you switch to another window.\n",
-  "suiteDownloads": 783,
+  "version": "1.1.10",
+  "file": "GL-Performance-Suite-1.1.10.exe",
+  "url": "https://github.com/DevXTeam-hub/GL-Suite-Releases/releases/download/v1.1.10/GL-Performance-Suite-1.1.10.exe",
+  "size": 76213248,
+  "published": "2026-12-08T01:32:35Z",
+  "notes": "GL Performance Suite 1.1.10\n\nPUBG graphics on a fresh install (new)\n- On a fresh PUBG install there is no settings file yet, so the chosen FPS and graphics presets could not be applied. Now, on the first launch only, PUBG starts normally, GL Suite closes GameLoop once it is up, writes your chosen presets while GameLoop is closed, and asks you to launch again.\n- Nothing is written while the game is running. Later launches work exactly as before.\n\nDisplay\n- TAC Panel's leftover display lock (it stays in GameLoop after TAC is removed) is removed at launch, so GL Suite's resolution applies. Its settings are saved in your GL Suite backups.\n- Fixed \"unrecognized PUBG display settings format\" on some PCs; a missing PUBG settings file on the first run no longer stops the launch.\n\nPUBG resource import\n- An import that stopped part way (for example when ADB dropped) now resumes and reuses the files already copied, instead of failing the free-space check.\n\nUninstall (new wizard)\n- Uninstall now opens a wizard like setup: Confirm → Uninstalling → Finish.\n- It puts back GameLoop's own renderer files and Windows startup, and removes GL Suite's firewall rules and sign-in startup.\n- Optional: also delete your GL Suite profiles, keymaps and backups.\n\nFixes\n- \"Block GameLoop auto-start\" now works after GameLoop was reinstalled in another folder.\n- Publisher shown as DevX in Windows Installed Apps.\n",
+  "suiteDownloads": 784,
   "gameloopDownloads": 244
 }
