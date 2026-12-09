@@ -1,10 +1,10 @@
 {
-  "version": "1.1.13",
-  "file": "GL-Performance-Suite-1.1.13.exe",
-  "url": "https://github.com/DevXTeam-hub/GL-Suite-Releases/releases/download/v1.1.13/GL-Performance-Suite-1.1.13.exe",
-  "size": 76226560,
-  "published": "2026-12-08T11:43:12Z",
-  "notes": "﻿## GL Performance Suite 1.1.13\n\n### Changes\n- GameLoop VM resources: the minimum is now **4 CPU cores** and **4 GB RAM**. The 2-core and 2 GB choices are gone; a saved 2 cores / 2 GB setting moves up to 4 automatically and is applied at the next Apply or Launch. Low RAM made PUBG drop grass and tree detail.\n- Recommended profiles give 4 cores on PCs with 6 or more threads and 4 GB on PCs with 7.5 GB or more usable memory.\n- Choosing **OpenGL** as the graphics engine now shows a warning that it can cause camera and mouse stutter, with a one-click switch to **Vulkan**.\n\n### Interface\n- Removed from view: the profile dropdown, Quick profiles, Recommended profile, Auto optimize and Best graphics buttons, NVIDIA Image Scaling card, Camera and aiming card, the PC Check GPU / Boost Lab buttons, and the PUBG resources Back up / Open backups folder buttons.\n- Restore profile defaults and Restart GameLoop stay in Quick Actions.\r\n",
-  "suiteDownloads": 1138,
-  "gameloopDownloads": 316
+  "version": "1.1.14",
+  "file": "GL-Performance-Suite-1.1.14.exe",
+  "url": "https://github.com/DevXTeam-hub/GL-Suite-Releases/releases/download/v1.1.14/GL-Performance-Suite-1.1.14.exe",
+  "size": 76236800,
+  "published": "2026-12-09T15:50:19Z",
+  "notes": "﻿## GL Performance Suite 1.1.14\n\n### Smoother gameplay\n- **Mouse stuttering fix:** turning the camera is now smooth and even. Fast and slow mouse movements feel the same, so aiming is more consistent. This is switched on automatically while you play and goes back to normal when you close the game.\n- **Fewer popups during play:** the small GameLoop messages that appeared at the top of the screen during a match are now hidden, so nothing covers your game.\n\n### Controls\n- **Scope button fix:** right-click no longer freezes the camera when your gun is on your back, and opening the scope is no longer blocked when you fire at the same time. Updated in all keymap layouts.\n\n### PC Check\n- New checks show whether GameLoop runs on its fast engine, whether GameLoop's engine is installed, and whether your Windows is a standard version.\n- If your Windows settings slow GameLoop down, a new **Set Windows for GameLoop** button fixes them for you (a restart is needed), and **Restore Windows settings** puts them back anytime.\n- Fixed checks sometimes showing \"Unknown\".\n- Cleaner page: rarely used buttons and rows removed.\n\n### Other\n- The popup suggesting Vulkan when you pick OpenGL has been removed.\r\n",
+  "suiteDownloads": 1154,
+  "gameloopDownloads": 324
 }
