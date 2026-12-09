@@ -5,6 +5,6 @@
   "size": 76236800,
   "published": "2026-12-09T15:50:19Z",
   "notes": "﻿## GL Performance Suite 1.1.14\n\n### Smoother gameplay\n- **Mouse stuttering fix:** turning the camera is now smooth and even. Fast and slow mouse movements feel the same, so aiming is more consistent. This is switched on automatically while you play and goes back to normal when you close the game.\n- **Fewer popups during play:** the small GameLoop messages that appeared at the top of the screen during a match are now hidden, so nothing covers your game.\n\n### Controls\n- **Scope button fix:** right-click no longer freezes the camera when your gun is on your back, and opening the scope is no longer blocked when you fire at the same time. Updated in all keymap layouts.\n\n### PC Check\n- New checks show whether GameLoop runs on its fast engine, whether GameLoop's engine is installed, and whether your Windows is a standard version.\n- If your Windows settings slow GameLoop down, a new **Set Windows for GameLoop** button fixes them for you (a restart is needed), and **Restore Windows settings** puts them back anytime.\n- Fixed checks sometimes showing \"Unknown\".\n- Cleaner page: rarely used buttons and rows removed.\n\n### Other\n- The popup suggesting Vulkan when you pick OpenGL has been removed.\r\n",
-  "suiteDownloads": 1154,
-  "gameloopDownloads": 324
+  "suiteDownloads": 1200,
+  "gameloopDownloads": 329
 }
