@@ -5,6 +5,6 @@
   "size": 76236800,
   "published": "2026-12-09T18:19:32Z",
   "notes": "﻿## GL Performance Suite 1.1.15\n\n### Fixes\n- **Display settings now apply on every PC:** on some PCs, another optimisation tool locked PUBG's resolution, so choosing 2K, 4K or an iPad view size showed \"The PUBG display update did not verify\". GL Suite now clears that lock automatically and your chosen resolution applies. Nothing changes for everyone else.\n\n### Other\n- General improvements.\r\n",
-  "suiteDownloads": 1418,
-  "gameloopDownloads": 367
+  "suiteDownloads": 1434,
+  "gameloopDownloads": 371
 }
