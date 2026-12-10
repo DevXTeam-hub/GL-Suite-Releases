@@ -5,6 +5,6 @@
   "size": 76313088,
   "published": "2026-12-10T17:55:28Z",
   "notes": "## GL Performance Suite 1.1.16\n\n### New\n- **Mouse stays inside GameLoop:** click inside the game window and the mouse can no longer slip onto another screen or app during play. Alt+Tab, the Windows key or minimizing frees it as usual.\n- **Leave the game window with one key:** when GameLoop is not fullscreen, press Ctrl once to move the mouse outside. Click inside GameLoop again to lock it back. In fullscreen, Ctrl does nothing.\n\n### Other\n- General improvements.\n",
-  "suiteDownloads": 1554,
-  "gameloopDownloads": 393
+  "suiteDownloads": 1645,
+  "gameloopDownloads": 418
 }
