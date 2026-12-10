@@ -1,10 +1,10 @@
 {
-  "version": "1.1.16",
-  "file": "GL-Performance-Suite-1.1.16.exe",
-  "url": "https://github.com/DevXTeam-hub/GL-Suite-Releases/releases/download/v1.1.16/GL-Performance-Suite-1.1.16.exe",
-  "size": 76313088,
-  "published": "2026-12-10T17:55:28Z",
-  "notes": "## GL Performance Suite 1.1.16\n\n### New\n- **Mouse stays inside GameLoop:** click inside the game window and the mouse can no longer slip onto another screen or app during play. Alt+Tab, the Windows key or minimizing frees it as usual.\n- **Leave the game window with one key:** when GameLoop is not fullscreen, press Ctrl once to move the mouse outside. Click inside GameLoop again to lock it back. In fullscreen, Ctrl does nothing.\n\n### Other\n- General improvements.\n",
-  "suiteDownloads": 1722,
-  "gameloopDownloads": 436
+  "version": "1.1.17",
+  "file": "GL-Performance-Suite-1.1.17.exe",
+  "url": "https://github.com/DevXTeam-hub/GL-Suite-Releases/releases/download/v1.1.17/GL-Performance-Suite-1.1.17.exe",
+  "size": 76315136,
+  "published": "2026-12-10T22:08:05Z",
+  "notes": "Smoother mouse and camera\r\nKeymap fixes\r\nKeep your own keymap after updates\r\nGeneral improvements",
+  "suiteDownloads": 1759,
+  "gameloopDownloads": 451
 }
