@@ -1,10 +1,10 @@
 {
-  "version": "1.1.17",
-  "file": "GL-Performance-Suite-1.1.17.exe",
-  "url": "https://github.com/DevXTeam-hub/GL-Suite-Releases/releases/download/v1.1.17/GL-Performance-Suite-1.1.17.exe",
+  "version": "1.1.18",
+  "file": "GL-Performance-Suite-1.1.18.exe",
+  "url": "https://github.com/DevXTeam-hub/GL-Suite-Releases/releases/download/v1.1.18/GL-Performance-Suite-1.1.18.exe",
   "size": 76315136,
-  "published": "2026-12-10T22:08:05Z",
-  "notes": "## GL Performance Suite 1.1.17\n\n### Fixes\n- **Smoother camera:** fixed camera jerks and uneven aim speed while playing.\n- **Keymap fixes:** grenade, smoke and stun throws switch between high and low toss with right-click again, and the adrenaline key works.\n- **Graphics on a new install:** your chosen graphics now stay applied after installing PUBG fresh.\n\n### New\n- **Keep your own keymap:** if you changed a keymap in GameLoop, an update now asks before replacing it with the new built-in layout.\n- **Close GameLoop** also repairs the Android disk when needed.\n- **OpenGL check:** when OpenGL is selected, the OpenGL files are checked and repaired before launch.\n\n### Other\n- General improvements.\n",
-  "suiteDownloads": 1759,
+  "published": "2026-12-10T22:14:28Z",
+  "notes": "Smoother mouse and camera\r\nKeymap fixes\r\nKeep your own keymap after updates\r\nGeneral improvements",
+  "suiteDownloads": 1771,
   "gameloopDownloads": 451
 }
