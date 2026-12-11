@@ -1,10 +1,10 @@
 {
-  "version": "1.1.19",
-  "file": "GL-Performance-Suite-1.1.19.exe",
-  "url": "https://github.com/DevXTeam-hub/GL-Suite-Releases/releases/download/v1.1.19/GL-Performance-Suite-1.1.19.exe",
-  "size": 76327936,
-  "published": "2026-12-11T10:52:36Z",
-  "notes": "## GL Performance Suite 1.1.19\n\n### New\n- **PUBG Mobile Flash (experimental):** GL Suite now finds PUBG Mobile Flash in GameLoop and can launch it, sync its display, apply graphics presets and add the built-in keymaps for it. Please do not use your main account with it.\n- **Game cards on Home:** pick your game from a card. Each game keeps its own profile, so changes to one game do not change the other.\n\n### Fixes\n- Create log no longer crashes.\n- Setup check and uninstall fixes.\n\n### Other\n- General improvements.\n",
-  "suiteDownloads": 2717,
-  "gameloopDownloads": 596
+  "version": "1.1.20",
+  "file": "GL-Performance-Suite-1.1.20.exe",
+  "url": "https://github.com/DevXTeam-hub/GL-Suite-Releases/releases/download/v1.1.20/GL-Performance-Suite-1.1.20.exe",
+  "size": 78488576,
+  "published": "2026-12-11T20:35:54Z",
+  "notes": "- Simplified settings for PUBG Mobile Flash and Call of Duty: Mobile.\n- Improved compatibility across different PCs.\n- Improved memory settings for PCs with less RAM.",
+  "suiteDownloads": 2725,
+  "gameloopDownloads": 597
 }
