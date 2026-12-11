@@ -5,6 +5,6 @@
   "size": 76327936,
   "published": "2026-12-11T10:52:36Z",
   "notes": "## GL Performance Suite 1.1.19\n\n### New\n- **PUBG Mobile Flash (experimental):** GL Suite now finds PUBG Mobile Flash in GameLoop and can launch it, sync its display, apply graphics presets and add the built-in keymaps for it. Please do not use your main account with it.\n- **Game cards on Home:** pick your game from a card. Each game keeps its own profile, so changes to one game do not change the other.\n\n### Fixes\n- Create log no longer crashes.\n- Setup check and uninstall fixes.\n\n### Other\n- General improvements.\n",
-  "suiteDownloads": 2363,
-  "gameloopDownloads": 527
+  "suiteDownloads": 2459,
+  "gameloopDownloads": 545
 }
