@@ -1,10 +1,10 @@
 {
-  "version": "1.1.20",
-  "file": "GL-Performance-Suite-1.1.20.exe",
-  "url": "https://github.com/DevXTeam-hub/GL-Suite-Releases/releases/download/v1.1.20/GL-Performance-Suite-1.1.20.exe",
-  "size": 78488576,
-  "published": "2026-12-11T20:35:54Z",
-  "notes": "- Simplified settings for PUBG Mobile Flash and Call of Duty: Mobile.\n- Improved compatibility across different PCs.\n- Improved memory settings for PCs with less RAM.",
-  "suiteDownloads": 3046,
+  "version": "1.1.21",
+  "file": "GL-Performance-Suite-1.1.21.exe",
+  "url": "https://github.com/DevXTeam-hub/GL-Suite-Releases/releases/download/v1.1.21/GL-Performance-Suite-1.1.21.exe",
+  "size": 78496256,
+  "published": "2026-12-12T00:34:40Z",
+  "notes": "- Added separate Discord and Google Chrome modes for GameLoop play.\n- Added an AMD GPU preference for GameLoop.\n- Ctrl now releases the mouse in fullscreen so it can move to another screen.\n\nKnown issue\n\n- Some Chrome tabs may remain limited after GameLoop closes until Chrome restarts.",
+  "suiteDownloads": 3054,
   "gameloopDownloads": 637
 }
