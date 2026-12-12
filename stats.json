@@ -5,6 +5,6 @@
   "size": 78496256,
   "published": "2026-12-12T00:34:40Z",
   "notes": "- Added separate Discord and Google Chrome modes for GameLoop play.\n- Added an AMD GPU preference for GameLoop.\n- Ctrl now releases the mouse in fullscreen so it can move to another screen.\n\nKnown issue\n\n- Some Chrome tabs may remain limited after GameLoop closes until Chrome restarts.",
-  "suiteDownloads": 3276,
-  "gameloopDownloads": 666
+  "suiteDownloads": 3357,
+  "gameloopDownloads": 673
 }
