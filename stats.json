@@ -1,10 +1,10 @@
 {
-  "version": "1.1.21",
-  "file": "GL-Performance-Suite-1.1.21.exe",
-  "url": "https://github.com/DevXTeam-hub/GL-Suite-Releases/releases/download/v1.1.21/GL-Performance-Suite-1.1.21.exe",
-  "size": 78496256,
-  "published": "2026-12-12T00:34:40Z",
-  "notes": "- Added separate Discord and Google Chrome modes for GameLoop play.\n- Added an AMD GPU preference for GameLoop.\n- Ctrl now releases the mouse in fullscreen so it can move to another screen.\n\nKnown issue\n\n- Some Chrome tabs may remain limited after GameLoop closes until Chrome restarts.",
-  "suiteDownloads": 3735,
-  "gameloopDownloads": 737
+  "version": "1.1.22",
+  "file": "GL-Performance-Suite-1.1.22.exe",
+  "url": "https://github.com/DevXTeam-hub/GL-Suite-Releases/releases/download/v1.1.22/GL-Performance-Suite-1.1.22.exe",
+  "size": 78532096,
+  "published": "2026-12-12T16:29:33Z",
+  "notes": "Added support for GameLoop 7.0.192.0 alongside 7.0.176.0. Added Arabic and Urdu interface options with improved translated messages and reports. Made Set Windows for GameLoop always available. Improved cleanup of old temporary files and handling of saved settings.",
+  "suiteDownloads": 3748,
+  "gameloopDownloads": 740
 }
