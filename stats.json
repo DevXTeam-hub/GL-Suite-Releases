@@ -1,10 +1,10 @@
 {
-  "version": "1.1.22",
-  "file": "GL-Performance-Suite-1.1.22.exe",
-  "url": "https://github.com/DevXTeam-hub/GL-Suite-Releases/releases/download/v1.1.22/GL-Performance-Suite-1.1.22.exe",
-  "size": 78532096,
-  "published": "2026-12-12T16:29:33Z",
-  "notes": "Added support for GameLoop 7.0.192.0 alongside 7.0.176.0. Added Arabic and Urdu interface options with improved translated messages and reports. Made Set Windows for GameLoop always available. Improved cleanup of old temporary files and handling of saved settings.",
-  "suiteDownloads": 4994,
-  "gameloopDownloads": 993
+  "version": "1.1.24",
+  "file": "GL-Performance-Suite-1.1.24.exe",
+  "url": "https://github.com/DevXTeam-hub/GL-Suite-Releases/releases/download/v1.1.24/GL-Performance-Suite-1.1.24.exe",
+  "size": 87695872,
+  "published": "2026-12-13T22:52:18Z",
+  "notes": "Mouse improvements\nFixed GameLoop closing and startup problems\nNew quick start guide\nTurkish language added",
+  "suiteDownloads": 5039,
+  "gameloopDownloads": 1002
 }
