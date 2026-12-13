@@ -5,6 +5,6 @@
   "size": 78532096,
   "published": "2026-12-12T16:29:33Z",
   "notes": "Added support for GameLoop 7.0.192.0 alongside 7.0.176.0. Added Arabic and Urdu interface options with improved translated messages and reports. Made Set Windows for GameLoop always available. Improved cleanup of old temporary files and handling of saved settings.",
-  "suiteDownloads": 4960,
-  "gameloopDownloads": 986
+  "suiteDownloads": 4994,
+  "gameloopDownloads": 993
 }
