@@ -4,7 +4,7 @@
   "url": "https://github.com/DevXTeam-hub/GL-Suite-Releases/releases/download/v1.1.26/GL-Performance-Suite-1.1.26.exe",
   "size": 90456064,
   "published": "2026-12-14T17:03:33Z",
-  "notes": "More iPad view and ultrawide sizes, with screen size fixes\nThe right keymap is selected automatically, with a Reset keymap button\nNew Mouse DPI setting for your camera speed\nOptional desktop shortcuts for your games",
-  "suiteDownloads": 5830,
-  "gameloopDownloads": 1124
+  "notes": "## What's new in 1.1.26\n\n**Screen sizes**\n- New iPad view sizes: 1280 × 1080, 1440 × 1400, 1450 × 1400, 1660 × 1620, 1680 × 1050, 2048 × 1728 and 2560 × 2014\n- New ultrawide size: 3440 × 1440\n- Fixed some iPad view sizes opening smaller than chosen\n- Fixed a black screen with some iPad view sizes\n\n**Keymaps**\n- The right keymap for your resolution is selected every time you launch the game\n- Buttons you move are saved and come back with their resolution\n- New Reset keymap button\n\n**Mouse**\n- New Mouse DPI setting that matches the camera speed to your mouse. Off by default\n- A helpful hint when your mouse runs at a low speed setting\n\n**Also new**\n- Optional desktop shortcuts that start your game with one click. Off by default\n- Cleaner Health & Setup page\n",
+  "suiteDownloads": 5861,
+  "gameloopDownloads": 1127
 }
