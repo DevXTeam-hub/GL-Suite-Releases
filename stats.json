@@ -4,7 +4,7 @@
   "url": "https://github.com/DevXTeam-hub/GL-Suite-Releases/releases/download/v1.1.28/GL-Performance-Suite-1.1.28.exe",
   "size": 90463744,
   "published": "2026-12-14T21:37:43Z",
-  "notes": "New Smooth camera for low sensitivity: less stutter, with a slower camera\nIt is on by default. You can turn it off in Mouse & Keys\nIt follows your sensitivity when you change it in the game\nThe Mouse DPI setting was removed",
+  "notes": "## What's new in 1.1.28\n\n**Smooth camera**\n- New Smooth camera for players with a low camera sensitivity: less stutter when you look around\n- The camera turns slower at a low sensitivity while this is on. At a higher sensitivity nothing changes\n- Change your sensitivity in the game and the camera follows on its own\n- Your game sensitivity is never changed\n- On by default. You can turn it off in Mouse & Keys at any time, also while you play\n\n**Removed**\n- The Mouse DPI setting\n- The mouse speed hint\n",
   "suiteDownloads": 6403,
   "gameloopDownloads": 1185
 }
