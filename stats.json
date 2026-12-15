@@ -5,6 +5,6 @@
   "size": 90448384,
   "published": "2026-12-15T16:06:10Z",
   "notes": "## What's new in 1.1.30\n\n**Smoother camera**\n- New GL Suite keymaps: the camera breaks less when you turn fast\n- Keymaps you edited yourself get the same camera fix, and your own changes stay\n- The mouse feels the same in every match\n\n**Removed**\n- Smooth camera: the camera is back to its normal speed. If you raised your sensitivity in the game for it, you can lower it again\n",
-  "suiteDownloads": 7827,
-  "gameloopDownloads": 1325
+  "suiteDownloads": 7945,
+  "gameloopDownloads": 1338
 }
