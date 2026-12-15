@@ -5,6 +5,6 @@
   "size": 90463744,
   "published": "2026-12-14T21:37:43Z",
   "notes": "## What's new in 1.1.28\n\n**Smooth camera**\n- New Smooth camera for players with a low camera sensitivity: less stutter when you look around\n- The camera turns slower at a low sensitivity while this is on. At a higher sensitivity nothing changes\n- Change your sensitivity in the game and the camera follows on its own\n- Your game sensitivity is never changed\n- On by default. You can turn it off in Mouse & Keys at any time, also while you play\n\n**Removed**\n- The Mouse DPI setting\n- The mouse speed hint\n",
-  "suiteDownloads": 7017,
-  "gameloopDownloads": 1241
+  "suiteDownloads": 7101,
+  "gameloopDownloads": 1252
 }
