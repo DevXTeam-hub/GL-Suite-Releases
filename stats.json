@@ -1,10 +1,10 @@
 {
-  "version": "1.1.30",
-  "file": "GL-Performance-Suite-1.1.30.exe",
-  "url": "https://github.com/DevXTeam-hub/GL-Suite-Releases/releases/download/v1.1.30/GL-Performance-Suite-1.1.30.exe",
-  "size": 90448384,
-  "published": "2026-12-15T16:06:10Z",
-  "notes": "## What's new in 1.1.30\n\n**Smoother camera**\n- New GL Suite keymaps: the camera breaks less when you turn fast\n- Keymaps you edited yourself get the same camera fix, and your own changes stay\n- The mouse feels the same in every match\n\n**Removed**\n- Smooth camera: the camera is back to its normal speed. If you raised your sensitivity in the game for it, you can lower it again\n",
+  "version": "1.1.32",
+  "file": "GL-Performance-Suite-1.1.32.exe",
+  "url": "https://github.com/DevXTeam-hub/GL-Suite-Releases/releases/download/v1.1.32/GL-Performance-Suite-1.1.32.exe",
+  "size": 90693632,
+  "published": "2026-12-16T16:45:10Z",
+  "notes": "Smoother camera with new keymaps\nNew Clear cache button and minimize to tray\nCustom size is back\nFull Arabic, Urdu and Turkish translation",
   "suiteDownloads": 8402,
   "gameloopDownloads": 1413
 }
