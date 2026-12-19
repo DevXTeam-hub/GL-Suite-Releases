@@ -5,6 +5,6 @@
   "size": 90693632,
   "published": "2026-12-16T16:45:10Z",
   "notes": "## What's new in 1.1.32\n\n**Smoother camera**\n- New GL Suite keymaps with a smoother camera when you turn\n- The camera stays smooth after you edit your keys in GameLoop\n\n**Display**\n- Full screen works better: GameLoop's menu bar now hides in full screen\n- Custom size is back. If your size matches one of ours, GL Suite sets our keymap for you. If not, it reminds you to set your keys yourself\n\n**New**\n- Minimizing GL Suite now sends it to the tray, with a small notice by the clock. Click the tray icon to open it again\n- New Clear cache button next to Close GameLoop: cleans Windows temporary files in one click\n- It asks before it starts and shows the progress with a percentage\n- Cleaned files are deleted for good, they do not go to the Recycle Bin\n\n**Languages**\n- Every GL Suite message is now in Arabic, Urdu and Turkish\n\n**Fixes**\n- Fixed a crash when closing GL Suite from the tray while a game was running\n",
-  "suiteDownloads": 10815,
+  "suiteDownloads": 10841,
   "gameloopDownloads": 1874
 }
