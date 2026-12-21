@@ -1,10 +1,10 @@
 {
-  "version": "1.1.57",
-  "file": "GL-Performance-Suite-1.1.57.exe",
-  "url": "https://github.com/DevXTeam-hub/GL-Suite-Releases/releases/download/v1.1.57/GL-Performance-Suite-1.1.57.exe",
-  "size": 101222400,
-  "published": "2026-12-20T16:20:25Z",
-  "notes": "GL Suite now checks your Pro subscription once a day or when it expires, whichever comes first.\r\n\r\nYour saved game settings are kept if a subscription check is interrupted. Your Pro choices return automatically when your subscription is confirmed.",
-  "suiteDownloads": 12784,
-  "gameloopDownloads": 2018
+  "version": "1.1.68",
+  "file": "GL-Performance-Suite-1.1.68.exe",
+  "url": "https://github.com/DevXTeam-hub/GL-Suite-Releases/releases/download/v1.1.68/GL-Performance-Suite-1.1.68.exe",
+  "size": 98616832,
+  "published": "2026-12-21T20:55:09Z",
+  "notes": "What's new\r\n• The Network section is now marked as beta. You'll see a short notice the first time you open it.\r\n• Support for the older 32-bit GameLoop has been removed. Your saved settings are kept.\r\n• If your chosen key mapping can't be found, the app now continues with the default one instead of stopping with an error.\r\n• The display info now shows the resolution your game actually runs at.\r\n• Improved subscription protection and more reliable connection to our servers.",
+  "suiteDownloads": 12786,
+  "gameloopDownloads": 2019
 }
