@@ -5,6 +5,6 @@
   "size": 98616832,
   "published": "2026-12-21T20:55:09Z",
   "notes": "What's new\r\n• The Network section is now marked as beta. You'll see a short notice the first time you open it.\r\n• Support for the older 32-bit GameLoop has been removed. Your saved settings are kept.\r\n• If your chosen key mapping can't be found, the app now continues with the default one instead of stopping with an error.\r\n• The display info now shows the resolution your game actually runs at.\r\n• Improved subscription protection and more reliable connection to our servers.",
-  "suiteDownloads": 13133,
-  "gameloopDownloads": 2028
+  "suiteDownloads": 13151,
+  "gameloopDownloads": 2032
 }
