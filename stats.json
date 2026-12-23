@@ -1,10 +1,10 @@
 {
-  "version": "1.1.69",
-  "file": "GL-Performance-Suite-1.1.69.exe",
-  "url": "https://github.com/DevXTeam-hub/GL-Suite-Releases/releases/download/v1.1.69/GL-Performance-Suite-1.1.69.exe",
-  "size": 98617344,
-  "published": "2026-12-22T13:03:30Z",
-  "notes": "What's new\n• Temporary fix for display glitches: if your picture looks doubled or shifted in full screen, turn on \"Use GameLoop's official DLL files\" in Health & Setup, then restart GameLoop from GL Suite. This may help while we work on a permanent fix.\n• This option is off by default. Picture upscaling and sharpening are not available while it is on.\n• The graphics status now shows which files are currently in use.\n",
-  "suiteDownloads": 14218,
-  "gameloopDownloads": 2110
+  "version": "1.1.73",
+  "file": "GL-Performance-Suite-1.1.73.exe",
+  "url": "https://github.com/DevXTeam-hub/GL-Suite-Releases/releases/download/v1.1.73/GL-Performance-Suite-1.1.73.exe",
+  "size": 98578432,
+  "published": "2026-12-23T15:40:50Z",
+  "notes": "What's new\n• Fixed dark blocks that could appear over the game picture on some PCs, in the lobby and in matches.\n• The two picture options that caused this have been removed. If GL Suite had turned them on, it puts your earlier settings back by itself the first time you open this version.\n• The Network section has been removed.\n• The display info now shows the picture scale GameLoop really uses.\n• Tidier Display page: the scene options now sit side by side, and the guide has new pictures.",
+  "suiteDownloads": 14232,
+  "gameloopDownloads": 2111
 }
