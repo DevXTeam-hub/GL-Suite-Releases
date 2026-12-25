@@ -5,6 +5,6 @@
   "size": 98578432,
   "published": "2026-12-23T15:40:50Z",
   "notes": "What's new\n• Fixed dark blocks that could appear over the game picture on some PCs, in the lobby and in matches.\n• The two picture options that caused this have been removed. If GL Suite had turned them on, it puts your earlier settings back by itself the first time you open this version.\n• The Network section has been removed.\n• The display info now shows the picture scale GameLoop really uses.\n• Tidier Display page: the scene options now sit side by side, and the guide has new pictures.",
-  "suiteDownloads": 15327,
-  "gameloopDownloads": 2180
+  "suiteDownloads": 15388,
+  "gameloopDownloads": 2185
 }
