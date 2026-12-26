@@ -1,10 +1,10 @@
 {
-  "version": "1.1.82",
-  "file": "GL-Performance-Suite-1.1.82.exe",
-  "url": "https://github.com/DevXTeam-hub/GL-Suite-Releases/releases/download/v1.1.82/GL-Performance-Suite-1.1.82.exe",
-  "size": 98918400,
-  "published": "2026-12-25T16:41:07Z",
-  "notes": "Performance and stability improvements.",
-  "suiteDownloads": 16315,
-  "gameloopDownloads": 2242
+  "version": "1.1.93",
+  "file": "GL-Performance-Suite-1.1.93.exe",
+  "url": "https://github.com/DevXTeam-hub/GL-Suite-Releases/releases/download/v1.1.93/GL-Performance-Suite-1.1.93.exe",
+  "size": 98931200,
+  "published": "2026-12-26T18:39:01Z",
+  "notes": "- Keys now press the right buttons again on the newest GameLoop.\n- The mouse stays in the game during a match and moves freely in the lobby.\n- Keybinding editor fixes and general improvements.",
+  "suiteDownloads": 16373,
+  "gameloopDownloads": 2251
 }
