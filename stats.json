@@ -1,10 +1,10 @@
 {
-  "version": "1.2.5",
-  "file": "GL-Performance-Suite-1.2.5.exe",
-  "url": "https://github.com/DevXTeam-hub/GL-Suite-Releases/releases/download/v1.2.5/GL-Performance-Suite-1.2.5.exe",
-  "size": 99184640,
-  "published": "2026-12-29T18:05:49Z",
-  "notes": "- Mouse fixes.\n- Resolution and display fixes.\n- More graphics options, applied with one click.\n- Pro can now be activated with a key.\n",
-  "suiteDownloads": 18680,
+  "version": "1.2.7",
+  "file": "GL-Performance-Suite-1.2.7.exe",
+  "url": "https://github.com/DevXTeam-hub/GL-Suite-Releases/releases/download/v1.2.7/GL-Performance-Suite-1.2.7.exe",
+  "size": 106214400,
+  "published": "2026-12-31T16:04:49Z",
+  "notes": "...",
+  "suiteDownloads": 18743,
   "gameloopDownloads": 2339
 }
