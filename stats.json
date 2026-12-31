@@ -1,10 +1,10 @@
 {
-  "version": "1.2.7",
-  "file": "GL-Performance-Suite-1.2.7.exe",
-  "url": "https://github.com/DevXTeam-hub/GL-Suite-Releases/releases/download/v1.2.7/GL-Performance-Suite-1.2.7.exe",
-  "size": 106214400,
-  "published": "2026-12-31T16:04:49Z",
-  "notes": "...",
-  "suiteDownloads": 18999,
+  "version": "1.2.8",
+  "file": "GL-Performance-Suite-1.2.8.exe",
+  "url": "https://github.com/DevXTeam-hub/GL-Suite-Releases/releases/download/v1.2.8/GL-Performance-Suite-1.2.8.exe",
+  "size": 106215936,
+  "published": "2026-12-31T22:20:55Z",
+  "notes": "- Better support for new GameLoop versions.\n- A clear message when your GL Suite version is no longer supported.\n- Stability improvements.\n- GL Suite sends your PC ID, GameLoop version and GL Suite version to our server to check that they are supported.\n",
+  "suiteDownloads": 19211,
   "gameloopDownloads": 2339
 }
