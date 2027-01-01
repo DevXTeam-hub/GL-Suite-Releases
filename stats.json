@@ -1,10 +1,10 @@
 {
-  "version": "1.2.8",
-  "file": "GL-Performance-Suite-1.2.8.exe",
-  "url": "https://github.com/DevXTeam-hub/GL-Suite-Releases/releases/download/v1.2.8/GL-Performance-Suite-1.2.8.exe",
-  "size": 106215936,
-  "published": "2026-12-31T22:20:55Z",
-  "notes": "- Better support for new GameLoop versions.\n- A clear message when your GL Suite version is no longer supported.\n- Stability improvements.\n- GL Suite sends your PC ID, GameLoop version and GL Suite version to our server to check that they are supported.\n",
-  "suiteDownloads": 19531,
+  "version": "1.2.9",
+  "file": "GL-Performance-Suite-1.2.9.exe",
+  "url": "https://github.com/DevXTeam-hub/GL-Suite-Releases/releases/download/v1.2.9/GL-Performance-Suite-1.2.9.exe",
+  "size": 106455040,
+  "published": "2027-01-01T08:46:08Z",
+  "notes": "- New look: clearer buttons with icons on every page\n- Short and simple status messages\n- New update card: update now, or press Cancel and keep using GL Suite\n- GL Suite now notices when GameLoop updates itself, no restart needed\n- Fix for missing objects in the game now works on more GameLoop versions\n- Your PC ID now has its own card, easy to find and copy\n- Small fixes in Urdu and Arabic\n",
+  "suiteDownloads": 19563,
   "gameloopDownloads": 2339
 }
