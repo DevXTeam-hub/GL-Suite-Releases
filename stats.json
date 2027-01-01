@@ -5,6 +5,6 @@
   "size": 106215936,
   "published": "2026-12-31T22:20:55Z",
   "notes": "- Better support for new GameLoop versions.\n- A clear message when your GL Suite version is no longer supported.\n- Stability improvements.\n- GL Suite sends your PC ID, GameLoop version and GL Suite version to our server to check that they are supported.\n",
-  "suiteDownloads": 19392,
+  "suiteDownloads": 19531,
   "gameloopDownloads": 2339
 }
