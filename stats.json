@@ -5,6 +5,6 @@
   "size": 106455040,
   "published": "2027-01-01T08:46:08Z",
   "notes": "- The fix for missing objects in the game now works on more GameLoop versions (OpenGL and DirectX)\n- New look: clearer buttons with icons on every page\n- Short and simple status messages\n- New update card: update now, or press Cancel and keep using GL Suite\n- GL Suite now notices when GameLoop updates itself, no restart needed\n- Your PC ID now has its own card, easy to find and copy\n- Small fixes in Urdu and Arabic\n",
-  "suiteDownloads": 20435,
+  "suiteDownloads": 20544,
   "gameloopDownloads": 2339
 }
